@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAVO Gear | Industrial Leather Tools</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --savo-brown: #8b6545;
+            --savo-dark: #1a1a1a;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        .font-oswald { font-family: 'Oswald', sans-serif; }
+        
+        /* Hero Styling */
+        .hero-bg {
+            position: relative;
+            background-color: #1a1a1a;
+            overflow: hidden;
+        }
+        .hero-img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.4;
+        }
+        
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        
+        .product-card {
+            transition: transform 0.4s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+
+        /* Gradient for image overlays */
+        .img-overlay {
+            background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 50%);
+        }
+
+        /* Fallback for broken images to show meaningful text */
+        img {
+            color: #8b6545;
+            font-size: 12px;
+            font-style: italic;
+            background-color: #f3f4f6;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-[#1a1a1a]/95 backdrop-blur-md border-b border-white/10 py-5">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <a href="#" class="font-oswald text-2xl font-bold tracking-tighter text-white">
+                SAVO<span class="text-[#8b6545]">GEAR</span>
+            </a>
+            <div class="hidden md:flex space-x-10 text-[11px] font-bold tracking-[0.2em] text-white uppercase">
+                <a href="#about" class="hover:text-[#8b6545] transition-colors">Tentang</a>
+                <a href="#products" class="hover:text-[#8b6545] transition-colors">Produk</a>
+                <a href="#contact" class="hover:text-[#8b6545] transition-colors">Kontak</a>
+            </div>
+            <a href="https://wa.me/628111485828" class="bg-[#8b6545] text-white text-[10px] font-bold uppercase tracking-widest px-5 py-2.5 rounded-sm hover:bg-white hover:text-black transition-all">
+                WhatsApp Sales
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg h-screen flex items-center justify-center pt-20">
+        <img src="Set Tool Belt Scaffolding 2.jpg" alt="" class="hero-img">
+        <div class="relative z-10 text-center px-6 max-w-4xl">
+            <span class="text-[#8b6545] font-bold uppercase tracking-[0.4em] text-xs mb-6 block reveal">Industrial Strength Leather</span>
+            <h1 class="font-oswald text-6xl md:text-8xl font-bold text-white uppercase mb-8 leading-none reveal">
+                Standard <span class="text-[#8b6545]">Industri</span> Kelas Dunia
+            </h1>
+            <p class="text-gray-300 text-lg max-w-2xl mx-auto mb-10 font-light reveal">
+                Material Vegetable Tanned 4.0mm. Dirancang khusus untuk durabilitas tinggi dan kenyamanan kerja maksimal bagi para profesional.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center reveal">
+                <a href="#products" class="bg-[#8b6545] text-white font-oswald uppercase tracking-widest py-4 px-12 font-bold hover:bg-white hover:text-black transition-all">Koleksi Produk</a>
+                <a href="#contact" class="border border-white/40 text-white font-oswald uppercase tracking-widest py-4 px-12 font-bold hover:bg-white hover:text-black transition-all">Hubungi Kami</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+                <div class="reveal">
+                    <h2 class="font-oswald text-5xl font-bold uppercase mb-8 leading-tight">Ketangguhan <br><span class="text-[#8b6545]">Tanpa Kompromi</span></h2>
+                    <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+                        Kami mengerti bahwa di lapangan kerja, alat Anda adalah nyawa produktivitas Anda. Itulah mengapa SAVO Gear hanya menggunakan kulit sapi pilihan dengan ketebalan ekstrem untuk memastikan setiap jahitan dan sambungan mampu menahan beban perkakas berat bertahun-tahun.
+                    </p>
+                    <ul class="space-y-4 mb-10">
+                        <li class="flex items-center gap-4 text-sm font-bold uppercase tracking-wider">
+                            <i data-lucide="check-circle" class="text-[#8b6545] w-5 h-5"></i> Kulit Vegetable Tanned 4.0mm
+                        </li>
+                        <li class="flex items-center gap-4 text-sm font-bold uppercase tracking-wider">
+                            <i data-lucide="check-circle" class="text-[#8b6545] w-5 h-5"></i> Sistem Modular Fleksibel
+                        </li>
+                        <li class="flex items-center gap-4 text-sm font-bold uppercase tracking-wider">
+                            <i data-lucide="check-circle" class="text-[#8b6545] w-5 h-5"></i> Finishing Handmade Burnished
+                        </li>
+                    </ul>
+                </div>
+                <div class="reveal relative">
+                    <img src="Dr.Watermark_Gemini_1775709359410.jpg" alt="" class="w-full rounded-sm shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section id="products" class="py-32 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6 text-center mb-20 reveal">
+            <h2 class="font-oswald text-5xl font-bold uppercase mb-4 tracking-tighter">Katalog Produk</h2>
+            <div class="w-20 h-1 bg-[#8b6545] mx-auto mb-8"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+            <!-- Belt -->
+            <div class="bg-white product-card shadow-sm border border-gray-100 reveal">
+                <div class="aspect-square bg-gray-200 relative overflow-hidden">
+                    <img src="Belt.jpg" alt="" class="w-full h-full object-cover">
+                </div>
+                <div class="p-8">
+                    <h3 class="font-oswald text-2xl font-bold uppercase mb-3">Heavy-Duty Belt</h3>
+                    <p class="text-gray-500 text-sm font-light">Sabuk utama dengan sistem gesper besi ganda untuk keamanan maksimal.</p>
+                </div>
+            </div>
+
+            <!-- Ratchet -->
+            <div class="bg-white product-card shadow-sm border border-gray-100 reveal" style="transition-delay: 100ms;">
+                <div class="aspect-square bg-gray-200 relative overflow-hidden">
+                    <img src="Coboi Cover Ratchet & Screwdriver.jpg" alt="" class="w-full h-full object-cover">
+                </div>
+                <div class="p-8">
+                    <h3 class="font-oswald text-2xl font-bold uppercase mb-3">Ratchet Holster</h3>
+                    <p class="text-gray-500 text-sm font-light">Slot khusus ratchet dan obeng dengan desain asimetris yang ergonomis.</p>
+                </div>
+            </div>
+
+            <!-- Waterpass -->
+            <div class="bg-white product-card shadow-sm border border-gray-100 reveal" style="transition-delay: 200ms;">
+                <div class="aspect-square bg-gray-200 relative overflow-hidden">
+                    <img src="Waterpass Pouch.jpg" alt="" class="w-full h-full object-cover">
+                </div>
+                <div class="p-8">
+                    <h3 class="font-oswald text-2xl font-bold uppercase mb-3">Waterpass Pouch</h3>
+                    <p class="text-gray-500 text-sm font-light">Pelindung waterpass dengan kompartemen tertutup di bagian bawah.</p>
+                </div>
+            </div>
+
+            <!-- Measuring -->
+            <div class="bg-white product-card shadow-sm border border-gray-100 reveal">
+                <div class="aspect-square bg-gray-200 relative overflow-hidden">
+                    <img src="Measuring Pouch.jpg" alt="" class="w-full h-full object-cover">
+                </div>
+                <div class="p-8">
+                    <h3 class="font-oswald text-2xl font-bold uppercase mb-3">Measuring Pouch</h3>
+                    <p class="text-gray-500 text-sm font-light">Akses cepat untuk meteran gulung dengan pengait kulit yang kokoh.</p>
+                </div>
+            </div>
+
+            <!-- Multi Pocket -->
+            <div class="bg-white product-card shadow-sm border border-gray-100 reveal" style="transition-delay: 100ms;">
+                <div class="aspect-square bg-gray-200 relative overflow-hidden">
+                    <img src="Ratchet Pouch.jpg" alt="" class="w-full h-full object-cover">
+                </div>
+                <div class="p-8">
+                    <h3 class="font-oswald text-2xl font-bold uppercase mb-3">Multi-Pocket Pouch</h3>
+                    <p class="text-gray-500 text-sm font-light">Kantong serbaguna untuk berbagai jenis tang dan peralatan kecil lainnya.</p>
+                </div>
+            </div>
+
+            <!-- Full Set -->
+            <div class="bg-white product-card shadow-sm border border-gray-100 reveal" style="transition-delay: 200ms;">
+                <div class="aspect-square bg-gray-200 relative overflow-hidden">
+                    <img src="Gemini_Generated_Image_5ymou05ymou05ymo.jpg" alt="" class="w-full h-full object-cover">
+                </div>
+                <div class="p-8">
+                    <h3 class="font-oswald text-2xl font-bold uppercase mb-3">Full Scaffolding Set</h3>
+                    <p class="text-gray-500 text-sm font-light">Kombinasi lengkap semua modul untuk efisiensi kerja total di ketinggian.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="bg-[#1a1a1a] text-white pt-32 pb-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-20 mb-24">
+                <div class="reveal">
+                    <h2 class="font-oswald text-5xl font-bold uppercase mb-8">Informasi <br><span class="text-[#8b6545]">Kontak</span></h2>
+                    <div class="space-y-10">
+                        <div class="flex gap-6">
+                            <div class="w-12 h-12 bg-[#8b6545] flex items-center justify-center rounded-sm shrink-0">
+                                <i data-lucide="map-pin" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-oswald text-xl font-bold uppercase mb-2">Kantor Utama</h4>
+                                <p class="text-gray-400 text-sm leading-relaxed">
+                                    Ruko Permata Kota, Blok F 10, <br>
+                                    Jl. P. Tubagus Angke, Kota Adm. Jakarta Utara, <br>
+                                    DKI Jakarta, Kode Pos: 14450
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <div class="w-12 h-12 bg-[#8b6545] flex items-center justify-center rounded-sm shrink-0">
+                                <i data-lucide="phone" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-oswald text-xl font-bold uppercase mb-2">Layanan Sales</h4>
+                                <p class="text-gray-400 text-sm mb-1">WhatsApp / Call:</p>
+                                <a href="tel:08111485828" class="text-xl font-bold hover:text-[#8b6545] transition-colors tracking-widest">0811 1485 828</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal" style="transition-delay: 200ms;">
+                    <div class="bg-white/5 p-12 rounded-sm border border-white/10">
+                        <h3 class="font-oswald text-2xl font-bold uppercase mb-8">Ready to order?</h3>
+                        <p class="text-gray-400 mb-10 font-light">Setiap produk dibuat dengan ketelitian tinggi. Hubungi kami untuk pemesanan kustom atau dalam jumlah besar.</p>
+                        <a href="https://wa.me/628111485828" class="block w-full bg-[#8b6545] text-center text-white font-oswald uppercase tracking-widest py-4 font-bold hover:bg-white hover:text-black transition-all">
+                            Chat ke WhatsApp Sales
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pt-12 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] font-bold uppercase tracking-[0.2em] text-gray-500">
+                <div class="font-oswald text-2xl text-white">SAVO<span class="text-[#8b6545]">GEAR</span></div>
+                <div>&copy; 2026 SAVO GEAR INDUSTRIAL. ALL RIGHTS RESERVED.</div>
+                <div class="flex gap-8">
+                    <a href="#" class="hover:text-white transition-colors">Instagram</a>
+                    <a href="#" class="hover:text-white transition-colors">Catalog</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Init Lucide
+        lucide.createIcons();
+
+        // Reveal Animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
